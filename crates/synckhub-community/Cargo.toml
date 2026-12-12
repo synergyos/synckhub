@@ -1,0 +1,21 @@
+[package]
+authors.workspace = true
+name = "synckhub-community"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "SynckHub Community: serve your repositories from your own server"
+rust-version.workspace = true
+
+[[bin]]
+name = "synckhub-community"
+path = "src/main.rs"
+
+[dependencies]
+synckhub-core = { path = "../synckhub-core" }
+clap.workspace = true
+tokio.workspace = true
+
+[lints]
+workspace = true
