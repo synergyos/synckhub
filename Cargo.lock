@@ -1903,7 +1903,7 @@ checksum = "38e2e59f9899319b8392d162b49e5c1aa92bea310f46378de43eba6e47f5aebb"
 [[package]]
 name = "synck-file-folder"
 version = "0.6.0"
-source = "git+https://github.com/synergyos/synck?rev=84f77233e6b2481d9cf758f4de93479b4842f4f3#84f77233e6b2481d9cf758f4de93479b4842f4f3"
+source = "git+https://github.com/synergyos/synck?rev=9879c2def3f75736fe60acbdb19bd28ddc02c6ba#9879c2def3f75736fe60acbdb19bd28ddc02c6ba"
 dependencies = [
  "serde",
  "serde_json",
@@ -1917,7 +1917,7 @@ dependencies = [
 [[package]]
 name = "synck-items"
 version = "0.6.0"
-source = "git+https://github.com/synergyos/synck?rev=84f77233e6b2481d9cf758f4de93479b4842f4f3#84f77233e6b2481d9cf758f4de93479b4842f4f3"
+source = "git+https://github.com/synergyos/synck?rev=9879c2def3f75736fe60acbdb19bd28ddc02c6ba#9879c2def3f75736fe60acbdb19bd28ddc02c6ba"
 dependencies = [
  "base64 0.22.1",
  "cfb",
@@ -1938,7 +1938,7 @@ dependencies = [
 [[package]]
 name = "synck-local"
 version = "0.6.0"
-source = "git+https://github.com/synergyos/synck?rev=84f77233e6b2481d9cf758f4de93479b4842f4f3#84f77233e6b2481d9cf758f4de93479b4842f4f3"
+source = "git+https://github.com/synergyos/synck?rev=9879c2def3f75736fe60acbdb19bd28ddc02c6ba#9879c2def3f75736fe60acbdb19bd28ddc02c6ba"
 dependencies = [
  "anstream",
  "anstyle",
@@ -1976,7 +1976,7 @@ dependencies = [
 [[package]]
 name = "synck-sync"
 version = "0.6.0"
-source = "git+https://github.com/synergyos/synck?rev=84f77233e6b2481d9cf758f4de93479b4842f4f3#84f77233e6b2481d9cf758f4de93479b4842f4f3"
+source = "git+https://github.com/synergyos/synck?rev=9879c2def3f75736fe60acbdb19bd28ddc02c6ba#9879c2def3f75736fe60acbdb19bd28ddc02c6ba"
 dependencies = [
  "serde",
  "serde_json",
@@ -1989,7 +1989,7 @@ dependencies = [
 [[package]]
 name = "synck-vcs"
 version = "0.6.0"
-source = "git+https://github.com/synergyos/synck?rev=84f77233e6b2481d9cf758f4de93479b4842f4f3#84f77233e6b2481d9cf758f4de93479b4842f4f3"
+source = "git+https://github.com/synergyos/synck?rev=9879c2def3f75736fe60acbdb19bd28ddc02c6ba#9879c2def3f75736fe60acbdb19bd28ddc02c6ba"
 dependencies = [
  "async-trait",
  "chrono",
@@ -2009,7 +2009,7 @@ dependencies = [
 [[package]]
 name = "synck-vcs-sqlite"
 version = "0.6.0"
-source = "git+https://github.com/synergyos/synck?rev=84f77233e6b2481d9cf758f4de93479b4842f4f3#84f77233e6b2481d9cf758f4de93479b4842f4f3"
+source = "git+https://github.com/synergyos/synck?rev=9879c2def3f75736fe60acbdb19bd28ddc02c6ba#9879c2def3f75736fe60acbdb19bd28ddc02c6ba"
 dependencies = [
  "async-trait",
  "chrono",
