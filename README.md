@@ -1,8 +1,8 @@
-# SynckHub Core and SynckHub Community
+# SynckHub
 
-SynckHub Community lets you run your repositories on your own server and keep
-working without SynckHub: with our apps, your own apps or the
-[`synck`](https://github.com/synergyos/synck) command line. It is your way out.
+The open core of SynckHub. SynckHub Community lets you run your repositories
+on your own server and keep working without SynckHub: with our apps, your own
+apps or the [`synck`](https://github.com/synergyos/synck) command line.
 
 This repository holds two crates:
 
@@ -12,9 +12,9 @@ This repository holds two crates:
 - [`synckhub-community`](crates/synckhub-community): the `synckhub-community`
   program, Core on SQLite and plain repository directories.
 
-Community has no folder permissions, encryption, mail or web UI. Each token
-carries one repository role, Read-only or Member, on the repositories it names;
-the role is the most the token may do.
+Community serves whole repositories: no folder permissions, encryption or
+mail. Each token carries a repository role on the repositories it names; the
+role is the most the token may do.
 
 ## Use
 

@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   release:
-    if: github.repository == 'synergyos/synckhub-core' && github.ref == 'refs/heads/main'
+    if: github.repository == 'synergyos/synckhub' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     permissions:
