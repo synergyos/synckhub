@@ -24,11 +24,11 @@ unimplemented = "deny"
 
 [workspace.dependencies]
 # Synck (Apache-2.0), pinned to one public revision.
-synck-local = { git = "https://github.com/synergyos/synck", rev = "9879c2def3f75736fe60acbdb19bd28ddc02c6ba" }
-synck-vcs = { git = "https://github.com/synergyos/synck", rev = "9879c2def3f75736fe60acbdb19bd28ddc02c6ba" }
-synck-vcs-sqlite = { git = "https://github.com/synergyos/synck", rev = "9879c2def3f75736fe60acbdb19bd28ddc02c6ba" }
-synck-sync = { git = "https://github.com/synergyos/synck", rev = "9879c2def3f75736fe60acbdb19bd28ddc02c6ba" }
-synck-file-folder = { git = "https://github.com/synergyos/synck", rev = "9879c2def3f75736fe60acbdb19bd28ddc02c6ba" }
+synck-local = { git = "https://github.com/synergyos/synck", rev = "1fd2054d8f0ef110a37649bf09a68e0cd5bb762d" }
+synck-vcs = { git = "https://github.com/synergyos/synck", rev = "1fd2054d8f0ef110a37649bf09a68e0cd5bb762d" }
+synck-vcs-sqlite = { git = "https://github.com/synergyos/synck", rev = "1fd2054d8f0ef110a37649bf09a68e0cd5bb762d" }
+synck-sync = { git = "https://github.com/synergyos/synck", rev = "1fd2054d8f0ef110a37649bf09a68e0cd5bb762d" }
+synck-file-folder = { git = "https://github.com/synergyos/synck", rev = "1fd2054d8f0ef110a37649bf09a68e0cd5bb762d" }
 "cap-fs-ext" = "4"
 "cap-std" = "4"
 "chrono" = { "features" = ["serde"], "version" = "0.4" }
