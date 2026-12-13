@@ -47,6 +47,24 @@ SYNCK_TOKEN=<token> synck clone http://127.0.0.1:8740/v2/repositories/<repo_id> 
 server listens only on loopback. Another machine, even on the same home
 network, connects through HTTPS ([TLS](#tls)).
 
+## Bring a repository from SynckHub
+
+A repository's export from SynckHub (Settings > Advanced > Export, everything)
+is a ZIP holding one Synck repository: its history and file content in
+`.synck/`, and the Hub's own state (members, permissions, shared links) in
+`hub/`, which Community does not use. An export starts as a copy that follows
+its source; make it a repository of its own, then serve it:
+
+```bash
+unzip repository-<repo_id>.zip -d ~/Documents
+synck repository activate ~/Documents/repository-<repo_id> --author me --source-retired
+synckhub-community ~/synck-state --listen 127.0.0.1:8740 ~/Documents/repository-<repo_id>
+```
+
+The repository keeps its ID and its whole history. `--source-retired` states
+that you will not keep writing to it on SynckHub: the two copies do not sync
+again.
+
 ## Compared with Git's servers
 
 Git has two built-in ways to serve repositories:
