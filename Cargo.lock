@@ -2024,7 +2024,7 @@ dependencies = [
 
 [[package]]
 name = "synckhub-community"
-version = "0.1.0"
+version = "0.0.1"
 dependencies = [
  "clap",
  "synckhub-core",
@@ -2033,7 +2033,7 @@ dependencies = [
 
 [[package]]
 name = "synckhub-core"
-version = "0.1.0"
+version = "0.0.1"
 dependencies = [
  "axum",
  "base64 0.22.1",
